@@ -1,0 +1,5 @@
+{
+  "name": "Playwright Practice Playground",
+  "description": "A full-stack e-commerce app designed for QA automation practice with Playwright, featuring Shadow DOM, iframes, dynamic IDs, and a REST API.",
+  "requestFramePermissions": []
+}
